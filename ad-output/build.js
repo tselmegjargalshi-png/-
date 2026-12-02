@@ -31,14 +31,14 @@ const SETS = {
   A: {
     eyebrow: 'БАЙГУУЛЛАГЫН БЭЛГИЙН ИЖ БҮРДЭЛ',
     h1: 'Өвөрмөц дизайн,', h2: 'гоёмсог бэлгийн хайрцаг',
-    sub: () => 'Дэвтэр, үзэг, термос нэг хайрцагт багтсан иж бүрдэл',
+    sub: () => 'Дэвтэр, үзэг, усны сав нэг хайрцагт багтсан иж бүрдэл',
     badge: ['ЛОГО', 'ҮНЭГҮЙ'],
-    feats: [['pen','Бүрэн<br>захиалгаар'],['star','Логог<br>үнэгүй'],['palette','Дизайн<br>үнэгүй'],['doc','Нэхэмжлэх<br>үнэгүй'],['truck','Яаралтай<br>хүргэлт']],
+    feats: [['pen','Бүрэн<br>захиалгаар'],['star','Логог<br>үнэгүй'],['palette','Дизайн<br>үнэгүй'],['doc','Нэхэмжлэх<br>үнэгүй']],
   },
   B: {
     eyebrow: 'БАЙГУУЛЛАГЫН БЭЛГИЙН ИЖ БҮРДЭЛ',
     h1: 'Үйлдвэрээс шууд,', h2: 'мэргэжлийн захиалга',
-    sub: () => 'Дэвтэр, үзэг, термос, таны брэндийн лого бүхий бэлэг',
+    sub: () => 'Дэвтэр, үзэг, усны сав, таны брэндийн лого бүхий бэлэг',
     badge: ['ЛОГО', 'ЗАХИАЛГААР'],
     feats: [['palette','Дизайн<br>үнэгүй'],['percent','Их тоогоор<br>авбал хямд'],['star','Таны логог<br>хэвлэнэ']],
   },
@@ -47,7 +47,7 @@ const SETS = {
     h1: 'Гурван зүйлт', h2: 'бэлгийн иж бүрдэл',
     sub: (c) => `U хэлбэрийн товчтой дэвтэр, ${c} өнгө`,
     badge: ['A5', 'ДЭВТЭР'],
-    feats: [['notebook','A5<br>дэвтэр'],['thermos','Термос<br>аяга'],['pen','Үзэг'],['box','Бэлгийн<br>хайрцаг'],['bag','Бэлгийн<br>уут']],
+    feats: [['notebook','A5<br>дэвтэр'],['thermos','Усны<br>сав'],['pen','Үзэг'],['box','Бэлгийн<br>хайрцаг'],['bag','Бэлгийн<br>уут']],
   },
 };
 
@@ -146,8 +146,8 @@ h1 span{display:block;color:var(--h2);font-style:italic;font-size:${L.h2}px;whit
   </div></div>
 
   <div class="feats">${feats}</div>
-  <div class="cta">Захиалга өгөхийн тулд мессеж бичээрэй
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg>
+  <div class="cta">7-14 хоногийн дотор хүргэгдэнэ
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICON.truck}</svg>
   </div>
 </div></body></html>`;
 }
